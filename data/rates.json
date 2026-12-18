@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-17T11:51:21+00:00",
+  "updated_at": "2026-12-18T11:32:01+00:00",
   "source": "auxy-finance-lab veille",
   "rates": {
     "euribor_3m": {
       "label": "Euribor 3M",
-      "value": 2.941,
+      "value": 2.951,
       "unit": "%",
-      "as_of": "2026-12-15"
+      "as_of": "2026-12-16"
     },
     "euribor_12m": {
       "label": "Euribor 12M",
-      "value": 3.306,
+      "value": 3.323,
       "unit": "%",
-      "as_of": "2026-12-15"
+      "as_of": "2026-12-16"
     },
     "oat_10y": {
       "label": "OAT 10 ans",
-      "value": 4.408,
+      "value": 4.488,
       "unit": "%",
-      "as_of": "2026-12-16",
+      "as_of": "2026-12-17",
       "note": "TEC 10"
     },
     "bund_10y": {
@@ -29,7 +29,7 @@
     },
     "ust_10y": {
       "label": "UST 10 ans",
-      "value": 4.895,
+      "value": 4.971,
       "unit": "%"
     }
   }
