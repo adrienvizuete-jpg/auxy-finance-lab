@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T12:35:40+00:00",
+  "updated_at": "2026-12-24T12:43:32+00:00",
   "source": "auxy-finance-lab veille",
   "rates": {
     "euribor_3m": {
@@ -29,7 +29,7 @@
     },
     "ust_10y": {
       "label": "UST 10 ans",
-      "value": 5.01,
+      "value": 5.028,
       "unit": "%"
     }
   }
